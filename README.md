@@ -1,10 +1,10 @@
 # Graph-Theory-Submissions-Pak-Ilham-s-Class
 
-| Name | NRP | Class |
-| Bismantaka Revano Dirgantara | 5025241075 | IUP |
-| Naufal Bintang Brillian | 5025241168 | IUP |
-| Stephanie Gabriella Adiseputra | 5025241081 | IUP |
-|...|...|...
+| Name | NRP | Class |<br>
+| Bismantaka Revano Dirgantara | 5025241075 | IUP |<br>
+| Naufal Bintang Brillian | 5025241168 | IUP |<br>
+| Stephanie Gabriella Adiseputra | 5025241081 | IUP |<br>
+|...|...|...|<br>
 
 HOW TO USE:
 Enter input when prompted:
